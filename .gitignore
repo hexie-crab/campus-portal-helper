@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyz
+*.zip
+*.log
+*.lock
+config.json
+session.json
+.env
+.venv/
+.vscode/
+.idea/
