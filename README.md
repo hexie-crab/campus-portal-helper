@@ -1,6 +1,6 @@
 # 校园宽带助手
 
-点击桌面上的「校园网登录」，从手机热点切换到已保存的校园 Wi-Fi，自动完成网页认证。登录后可以关闭浏览器。助手不在后台常驻，也不会在开机或关机时自动操作。
+点击桌面上的「校园网登录」，自动切换到已保存的校园 Wi-Fi，自动完成网页认证。登录后可以关闭浏览器。助手不在后台常驻，也不会在开机或关机时自动操作。
 
 **[下载校园宽带助手 ZIP](https://github.com/hexie-crab/campus-portal-helper/archive/refs/heads/main.zip)** · Fedora KDE 已实测，Windows 10/11 为测试版。
 
